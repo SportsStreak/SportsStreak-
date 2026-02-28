@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>SportsStreak Soccer Tracker </title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="app">
+  <h1>SportStreak ⚽🤼</h1>
+  <p class="sub">Log practice. Track your week.</p>
+
+  <div class="card">
+    <h2>Add Session</h2>
+
+    <label>Date</label>
+    <input id="date" type="date" />
+
+    <label>Sport</label>
+    <select id="sport">
+      <option value="Soccer">Soccer</option>
+      <option value="Wrestling">Wrestling</option>
+    </select>
+
+    <label id="labelA">Goals</label>
+    <input id="statA" type="number" placeholder="0" />
+
+    <label id="labelB">Assists</label>
+    <input id="statB" type="number" placeholder="0" />
+
+    <label>Minutes</label>
+    <input id="minutes" type="number" placeholder="60" />
+
+    <label>Notes (optional)</label>
+    <input id="notes" type="text" placeholder="What did you work on?" />
+
+    <button id="addBtn">Add Session</button>
+  </div>
+<button id="deleteLastBtn">Delete Last Session</button>
+  <div class="card">
+    <h2>This Week</h2>
+    <p>Sessions: <span id="totalSessions">0</span></p>
+    <p>Minutes: <span id="totalMinutes">0</span></p>
+    <p><span id="totalLabelA">Goals</span>: <span id="totalA">0</span></p>
+    <p><span id="totalLabelB">Assists</span>: <span id="totalB">0</span></p>
+<button id="shareBtn">Share My Week</button>
+<p id="shareStatus" style="margin-top:8px;"></p>                             </div>
+
+  <div class="card">
+    <h2>Recent Sessions</h2>
+    <div id="sessionList"></div>
+  </div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
